@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Englisch: Lernspiele</title>
+<style>
+:root{--nacht:#0f1b2d;--panel:#1c2f4a;--rand:#36507a;--text:#f2f5fa;--ged:#a9b8cf;--gold:#f2c14e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#1d3352,var(--nacht) 70%);color:var(--text);
+  font:18px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:clamp(24px,5vw,56px) 20px}
+h1{font-size:clamp(2.4rem,7vw,4rem);margin:0;color:var(--gold);letter-spacing:-.02em;text-shadow:0 4px 0 #6b4c06}
+.unter{color:var(--ged);margin:.3em 0 2em}
+.spiel{margin-bottom:20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:rgba(28,47,74,.9);
+  border:1px solid var(--rand);border-radius:20px;padding:24px}
+@media(max-width:640px){.spiel{grid-template-columns:1fr}}
+.spiel h2{margin:0 0 .3em;font-size:1.6rem}
+.spiel p{margin:.3em 0;color:var(--ged)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:.6em 0 1em}
+.tags span{background:#243b5c;border:1px solid var(--rand);border-radius:99px;padding:3px 12px;font-size:.9rem}
+a.los{display:inline-flex;align-items:center;min-height:56px;padding:12px 26px;border-radius:14px;font-weight:800;font-size:1.15rem;
+  background:linear-gradient(180deg,var(--gold),#e0a526);color:#2a1d00;text-decoration:none;border:2px solid #b9861a}
+a.los:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.qr{background:#fff;border-radius:14px;padding:10px;text-align:center;color:#1b2430;font-size:.85rem}
+.qr img{width:170px;height:170px;display:block}
+footer{color:var(--ged);font-size:.9rem;margin-top:2.5em}
+h2.abschnitt{font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:2.2em 0 .8em;border-bottom:1px solid var(--rand);padding-bottom:.4em}
+.spiel.rzg{background:linear-gradient(160deg,rgba(52,40,30,.95),rgba(28,24,22,.95));border-color:#7a6146}
+.spiel.rzg .tags span{background:#3b2f24;border-color:#7a6146}
+a.lehr{color:var(--ged);font-size:.95rem;margin-left:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Englisch</h1>
+  <p class="unter">Lernspiele für den Englischunterricht auf der Oberstufe.</p>
+
+  <section class="spiel">
+    <div>
+      <h2>🤖 Room 12: Robot Rules</h2>
+      <p>Der Roboter Otto macht genau, was du sagst, Wort für Wort. Baue if-Sätze, damit er durch acht Räume kommt: Was gilt immer, was nur einmal und was würde passieren? Der Spiegel zeigt es dir. Ab Raum 4 brauchst du auch die Vorsilben un-, dis- und re-. Am Schluss baust du einen eigenen Raum und gibst ihn als Code weiter.</p>
+      <div class="tags"><span>Englisch</span><span>If-Sätze: zero, first, second</span><span>Vorsilben</span><span>2. Oberstufe</span><span>Open World 2, Unit 6</span><span>iPad quer</span></div>
+      <a class="los" href="room-12/">Spiel starten ▸</a>
+    </div>
+    <div class="qr"><img src="room-12/qr.svg" alt="QR-Code zum Spiel">Mit dem iPad scannen</div>
+  </section>
+
+  <footer>Läuft im Browser, ohne Login. Spielstände bleiben auf dem eigenen Gerät. Es werden keine Daten gesendet.</footer>
+</main>
+</body>
+</html>
