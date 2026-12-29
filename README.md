@@ -6,7 +6,7 @@ Lernspiele für den Englischunterricht auf der Oberstufe.
 
 | Spiel | Thema | Link |
 |---|---|---|
-| Gaslight (Vorschau) | Past simple und past continuous | https://kingofwar1918.github.io/Englisch/gaslight/ |
+| Gaslight | Past simple und past continuous, Lesen | https://kingofwar1918.github.io/Englisch/gaslight/ |
 | Room 12: Robot Rules | If-Sätze (zero, first, second conditional), Vorsilben un-, dis-, re- | https://kingofwar1918.github.io/Englisch/room-12/ |
 | Dabba Rush | must, mustn’t, don’t have to, should, may; höflich fragen | https://kingofwar1918.github.io/Englisch/dabba-rush/ |
 
